@@ -1,5 +1,7 @@
 'use client';
 
+// Image Input Component with Auto-Compression
+// Updated for Vercel deployment - 2026-12-02
 import { useState } from 'react';
 import { X, Upload, Link as LinkIcon } from 'lucide-react';
 
