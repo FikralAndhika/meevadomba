@@ -1,0 +1,27 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="200" rx="30" fill="#FCD34D"/>
+  
+  <!-- Simple Goat Icon -->
+  <g transform="translate(50, 60)">
+    <!-- Head -->
+    <ellipse cx="50" cy="30" rx="30" ry="25" fill="#1F2937"/>
+    
+    <!-- Horns -->
+    <path d="M 30 25 Q 25 15 20 20" stroke="#1F2937" stroke-width="4" fill="none"/>
+    <path d="M 70 25 Q 75 15 80 20" stroke="#1F2937" stroke-width="4" fill="none"/>
+    
+    <!-- Eyes -->
+    <circle cx="40" cy="30" r="3" fill="white"/>
+    <circle cx="60" cy="30" r="3" fill="white"/>
+    
+    <!-- Nose -->
+    <ellipse cx="50" cy="40" rx="8" ry="6" fill="#6B7280"/>
+    
+    <!-- Beard -->
+    <path d="M 50 50 L 50 65 M 45 55 L 45 65 M 55 55 L 55 65" stroke="#1F2937" stroke-width="2"/>
+  </g>
+  
+  <!-- Text (optional - dapat dihapus jika logo sudah ada text di luar) -->
+  <text x="100" y="170" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1F2937" text-anchor="middle">MEEVA</text>
+</svg>
