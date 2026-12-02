@@ -302,14 +302,14 @@ export default function ImageInput({ images, onChange }: ImageInputProps) {
               <span className="font-bold">📱</span>
               <div>
                 <p className="font-semibold">Dari HP:</p>
-                <p className="text-xs">Klik &quot;Upload Foto&quot; → Ambil foto atau pilih dari galeri</p>
+                <p className="text-xs">Klik {'"'}Upload Foto{'"'} → Ambil foto atau pilih dari galeri</p>
               </div>
             </div>
             <div className="flex items-start gap-2">
               <span className="font-bold">💻</span>
               <div>
                 <p className="font-semibold">Dari Laptop:</p>
-                <p className="text-xs">Klik &quot;Upload Foto&quot; → Pilih file (JPG/PNG/WEBP)</p>
+                <p className="text-xs">Klik {'"'}Upload Foto{'"'} → Pilih file (JPG/PNG/WEBP)</p>
               </div>
             </div>
             <div className="flex items-start gap-2">
@@ -336,7 +336,7 @@ export default function ImageInput({ images, onChange }: ImageInputProps) {
             <li>Foto pertama = foto utama di katalog</li>
             <li>Gunakan ← → untuk ubah urutan</li>
             <li>Foto disimpan langsung, tidak perlu koneksi internet</li>
-            <li>Jangan lupa klik &quot;Simpan&quot; di bawah!</li>
+            <li>Jangan lupa klik {'"'}Simpan{'"'} di bawah!</li>
           </ul>
         </div>
       )}
