@@ -1,0 +1,2 @@
+# Force fresh build by clearing ESLint cache
+.next/cache
