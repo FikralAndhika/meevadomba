@@ -140,7 +140,7 @@ export default function Footer() {
         {/* Copyright */}
         <div className="border-t border-gray-700 pt-8 text-center">
           <p className="text-gray-400 text-sm">
-            © {new Date().getFullYear()} {settings.siteName}. All rights reserved.
+            © {new Date().getFullYear()} {settings.site_name}. All rights reserved.
           </p>
           <p className="text-gray-500 text-xs mt-2">
             <Link href="/admin" className="hover:text-primary transition">

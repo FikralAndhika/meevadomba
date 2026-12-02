@@ -12,15 +12,20 @@ interface SheepCardProps {
 }
 
 export default function SheepCard({ sheep }: SheepCardProps) {
-  const [settings, setSettings] = useState(storage.getSettings());
+  const [settings, setSettings] = useState<any>(null);
 
   useEffect(() => {
-    setSettings(storage.getSettings());
+    const loadSettings = async () => {
+      const data = await storage.getSettings();
+      setSettings(data);
+    };
+    loadSettings();
   }, []);
 
   const handleWhatsAppClick = () => {
+    if (!settings) return;
     const message = `Halo, saya tertarik dengan domba berikut:\n\nNama: ${sheep.name}\nJenis: ${sheep.breed}\nBobot: ${sheep.weight} kg\nHarga: ${formatPrice(sheep.price)}\n\nMohon info lebih lanjut.`;
-    const link = generateWhatsAppLink(settings.whatsappNumber, message);
+    const link = generateWhatsAppLink(settings.whatsapp_number, message);
     window.open(link, '_blank');
   };
 

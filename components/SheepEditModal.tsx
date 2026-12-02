@@ -76,7 +76,6 @@ export default function SheepEditModal({ sheep, onClose, onSave }: SheepEditModa
             <ImageInput
               images={formData.images}
               onChange={handleImagesChange}
-              maxImages={10}
             />
             <p className="text-xs text-gray-500 mt-2">
               Upload max 10 foto. Foto akan otomatis dikompres. Max 5MB per foto.

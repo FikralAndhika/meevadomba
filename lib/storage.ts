@@ -1,4 +1,4 @@
-import { supabase, type Sheep as SupabaseSheep, type Testimonial as SupabaseTestimonial, type SiteSettings as SupabaseSiteSettings, type Expense as SupabaseExpense, type FAQ as SupabaseFAQ } from './supabase';
+import { supabase, type Sheep as SupabaseSheep, type Testimonial as SupabaseTestimonial, type SiteSettings as SupabaseSiteSettings, type Expense as SupabaseExpense, type FAQ as SupabaseFAQ, type Transaction as SupabaseTransaction } from './supabase';
 import { sheepData, testimonialData, defaultSiteSettings } from './data';
 
 // Re-export types from supabase
@@ -7,6 +7,7 @@ export type Testimonial = SupabaseTestimonial;
 export type SiteSettings = SupabaseSiteSettings;
 export type Expense = SupabaseExpense;
 export type FAQ = SupabaseFAQ;
+export type Transaction = SupabaseTransaction;
 
 // Default admin password
 const DEFAULT_ADMIN_PASSWORD = 'admin123';
